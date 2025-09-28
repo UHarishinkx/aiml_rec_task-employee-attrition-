@@ -145,4 +145,4 @@ This will:
 
 ## Author
 
-Machine Learning Engineer - Employee Analytics Project
+Harish U - Employee Analytics Project
